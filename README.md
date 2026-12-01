@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://nomoreidea.ir"><img src="https://img.shields.io/badge/Portfolio-nomoreidea.ir-38BDF8?style=for-the-badge&labelColor=0B1120&logo=safari&logoColor=38BDF8" alt="Portfolio" /></a>
-  <a href="https://github.com/Mahbodbe?tab=repositories"><img src="https://img.shields.io/badge/Projects-17%20Public%20Repos-34D399?style=for-the-badge&labelColor=0B1120&logo=github&logoColor=34D399" alt="Repositories" /></a>
+  <a href="https://github.com/Mahbodbe?tab=repositories"><img src="https://img.shields.io/badge/Projects-18%20Public%20Repos-34D399?style=for-the-badge&labelColor=0B1120&logo=github&logoColor=34D399" alt="Repositories" /></a>
   <img src="https://img.shields.io/badge/AUT-Electrical%20Engineering-818CF8?style=for-the-badge&labelColor=0B1120&logo=googlescholar&logoColor=818CF8" alt="AUT EE" />
 </p>
 

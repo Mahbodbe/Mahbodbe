@@ -1,24 +1,30 @@
-### Hi, I'm Mahbod
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/mb1384-pinout-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/mb1384-pinout-light.svg" />
+  <img alt="MB-1384 DIP-8 Pinout — Mahbod BemaniCham" src="./assets/mb1384-pinout-dark.svg" width="100%" />
+</picture>
 
-Electrical Engineering (Control Systems) undergrad at Amirkabir University of Technology (AUT).  
-Most of what's here is coursework, lab notes, and side projects I built to understand how things work under the hood — embedded systems, control/robotics, Qt/C++, and industrial network security (SCADA / IEC 61850).
+Electrical Engineering (Control Systems) undergrad at Amirkabir University of Technology (AUT), Tehran. Most of what lives here is lab work, embedded/FPGA experiments, SCADA security notes, and side projects I built to learn how things work under the hood.
 
-**Selected repos**
+### Selected repositories
 
-- [`snort3-windows`](https://github.com/Mahbodbe/snort3-windows) — Notes and build setup for running Snort 3 + LibDAQ on Windows with Npcap (from my SCADA/IDS internship at Modje Niroo).
-- [`goose-lab`](https://github.com/Mahbodbe/goose-lab) — Python lab for parsing IEC 61850 GOOSE Layer-2 frames (`0x88B8`) and reading SCL files.
-- [`Qt-Deep-Dive`](https://github.com/Mahbodbe/Qt-Deep-Dive) — Bilingual (EN/FA) study notes and C++17/20 rebuilds of *Mastering Qt 5*.
-- [`HammingProject`](https://github.com/Mahbodbe/HammingProject) — VHDL packet processor with single-bit Hamming ECC, simulated in ModelSim (with Parsa Bishe).
-- [`smart-parking`](https://github.com/Mahbodbe/smart-parking) — ESP32-S3 + RFID + dual-sensor parking prototype for Instrumentation Lab.
-- [`aut-assistant`](https://github.com/Mahbodbe/aut-assistant) — Open-source Android app (Kotlin / Jetpack Compose) for AUT food, sports, and Moodle deadlines.
-- [`nomoreidea`](https://github.com/Mahbodbe/nomoreidea) — Personal site formatted as an interactive component datasheet (`MB-1384`).
+| Project | Domain | Notes |
+| --- | --- | --- |
+| [`chehr`](https://github.com/Mahbodbe/chehr) | Web / PWA | Open-source Persian comparative mythology atlas (Iran, Elam, Norse, Greece, Egypt) with map, quiz & Zoroastrian calendar |
+| [`aut-assistant`](https://github.com/Mahbodbe/aut-assistant) | Android / Kotlin | Jetpack Compose app for AUT food, sports reservations, and Moodle deadlines |
+| [`snort3-windows`](https://github.com/Mahbodbe/snort3-windows) | OT / SCADA Security | Snort 3 + LibDAQ build & Windows Npcap setup from my R&D internship at Modje Niroo |
+| [`goose-lab`](https://github.com/Mahbodbe/goose-lab) | IEC 61850 / Python | Layer-2 GOOSE frame (`0x88B8`) parser, SCL reader, and latency lab |
+| [`HammingProject`](https://github.com/Mahbodbe/HammingProject) | VHDL / FPGA | RTL hardware packet processor with single-bit Hamming ECC, verified in ModelSim |
+| [`smart-parking`](https://github.com/Mahbodbe/smart-parking) | ESP32-S3 / PID | Dual-sensor parking prototype with PID barrier gate, RFID/ANPR entry, and live telemetry |
+| [`Qt-Deep-Dive`](https://github.com/Mahbodbe/Qt-Deep-Dive) | C++17/20 / Qt | 14-chapter bilingual (EN/FA) desktop engineering series |
+| [`nomoreidea`](https://github.com/Mahbodbe/nomoreidea) | Personal Site | Interactive `MB-1384` component datasheet & workbench oscilloscope ([nomoreidea.ir](https://nomoreidea.ir)) |
 
 <details>
 <summary>Coursework &amp; smaller repos</summary>
 
-- [`DoorLock`](https://github.com/Mahbodbe/DoorLock) — ATmega32 / ESP32 RFID door-lock
-- [`Logic-Circuit-C`](https://github.com/Mahbodbe/Logic-Circuit-C) — ATmega32 embedded-C exercises + Proteus files
-- [`VHDL-Learning-Project`](https://github.com/Mahbodbe/VHDL-Learning-Project) — Digital logic &amp; VHDL lab exercises
+- [`DoorLock`](https://github.com/Mahbodbe/DoorLock) — ATmega32 / ESP32 MFRC522 RFID door lock
+- [`Logic-Circuit-C`](https://github.com/Mahbodbe/Logic-Circuit-C) — ATmega32 embedded-C labs &amp; Proteus simulations
+- [`VHDL-Learning-Project`](https://github.com/Mahbodbe/VHDL-Learning-Project) — Digital logic &amp; VHDL exercises
 - [`AP1405`](https://github.com/Mahbodbe/AP1405) — Advanced Programming coursework (C++23, Python)
 - [`Learning-Qt`](https://github.com/Mahbodbe/Learning-Qt) — Small Qt5/Qt6 GUI practice apps
 - [`spotify-bot`](https://github.com/Mahbodbe/spotify-bot) · [`sale-bot`](https://github.com/Mahbodbe/sale-bot) — Python Telegram bots
@@ -27,4 +33,4 @@ Most of what's here is coursework, lab notes, and side projects I built to under
 
 ---
 
-[nomoreidea.ir](https://nomoreidea.ir) · [Telegram](https://t.me/Mb_Mb84) · [LinkedIn](https://www.linkedin.com/in/mahbod-bemanicham-048b252ab) · [mahbod2023@gmail.com](mailto:mahbod2023@gmail.com)
+[nomoreidea.ir](https://nomoreidea.ir) · [LinkedIn](https://www.linkedin.com/in/mahbod-bemanicham-048b252ab) · [Telegram](https://t.me/Mb_Mb84) · [mahbod2023@gmail.com](mailto:mahbod2023@gmail.com)

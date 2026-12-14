@@ -16,7 +16,7 @@ Electrical Engineering (Control Systems) undergrad at Amirkabir University of Te
 | [`aut-assistant`](https://github.com/Mahbodbe/aut-assistant) | Android / Kotlin | Jetpack Compose app for AUT food, sports reservations, and Moodle deadlines |
 | [`snort3-windows`](https://github.com/Mahbodbe/snort3-windows) | OT / SCADA Security | Snort 3 + LibDAQ build & Windows Npcap setup from my R&D internship at Modje Niroo |
 | [`goose-lab`](https://github.com/Mahbodbe/goose-lab) | IEC 61850 / Python | Layer-2 GOOSE frame (`0x88B8`) parser, SCL reader, and latency lab |
-| [`HammingProject`](https://github.com/Mahbodbe/HammingProject) | VHDL / FPGA | RTL hardware packet processor with single-bit Hamming ECC, verified in ModelSim |
+| [`HammingProject`](https://github.com/Mahbodbe/HammingProject) | VHDL / FPGA | RTL hardware packet processor with single-bit Hamming ECC, verified in ModelSim (with [@parsa84-pb](https://github.com/parsa84-pb)) |
 | [`smart-parking`](https://github.com/Mahbodbe/smart-parking) | ESP32-S3 / PID | Dual-sensor parking prototype with PID barrier gate, RFID/ANPR entry, and live telemetry |
 | [`Qt-Deep-Dive`](https://github.com/Mahbodbe/Qt-Deep-Dive) | C++17/20 / Qt | 14-chapter bilingual (EN/FA) desktop engineering series |
 | [`nomoreidea`](https://github.com/Mahbodbe/nomoreidea) | Personal Site | Interactive `MB-1384` component datasheet & workbench oscilloscope ([nomoreidea.ir](https://nomoreidea.ir)) |

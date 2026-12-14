@@ -1,8 +1,10 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/mb1384-pinout-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/mb1384-pinout-light.svg" />
-  <img alt="MB-1384 DIP-8 Pinout — Mahbod BemaniCham" src="./assets/mb1384-pinout-dark.svg" width="100%" />
-</picture>
+<a href="https://nomoreidea.ir">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/mb1384-pinout-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/mb1384-pinout-light.svg" />
+    <img alt="MB-1384 DIP-8 Pinout — Mahbod BemaniCham" src="./assets/mb1384-pinout-dark.svg" width="100%" />
+  </picture>
+</a>
 
 Electrical Engineering (Control Systems) undergrad at Amirkabir University of Technology (AUT), Tehran. Most of what lives here is lab work, embedded/FPGA experiments, SCADA security notes, and side projects I built to learn how things work under the hood.
 

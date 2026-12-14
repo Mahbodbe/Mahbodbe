@@ -12,7 +12,7 @@ Electrical Engineering (Control Systems) undergrad at Amirkabir University of Te
 
 | Project | Domain | Notes |
 | --- | --- | --- |
-| [`chehr`](https://github.com/Mahbodbe/chehr) | Web / PWA | Open-source Persian comparative mythology atlas (Iran, Elam, Norse, Greece, Egypt) with map, quiz & Zoroastrian calendar |
+| [`chehr`](https://github.com/Mahbodbe/chehr) | Web / PWA | Open-source Persian comparative mythology atlas (Iran, Elam, Norse, Greece, Egypt) with map, quiz &amp; Zoroastrian calendar ([live](https://mahbodbe.github.io/chehr/)) |
 | [`aut-assistant`](https://github.com/Mahbodbe/aut-assistant) | Android / Kotlin | Jetpack Compose app for AUT food, sports reservations, and Moodle deadlines |
 | [`snort3-windows`](https://github.com/Mahbodbe/snort3-windows) | OT / SCADA Security | Snort 3 + LibDAQ build & Windows Npcap setup from my R&D internship at Modje Niroo |
 | [`goose-lab`](https://github.com/Mahbodbe/goose-lab) | IEC 61850 / Python | Layer-2 GOOSE frame (`0x88B8`) parser, SCL reader, and latency lab |
